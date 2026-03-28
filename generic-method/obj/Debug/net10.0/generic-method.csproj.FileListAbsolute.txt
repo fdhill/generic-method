@@ -1,0 +1,15 @@
+D:\Folder D\kuliah\Semester 4\KPL\generic-method\generic-method\obj\Debug\net10.0\generic-method.GeneratedMSBuildEditorConfig.editorconfig
+D:\Folder D\kuliah\Semester 4\KPL\generic-method\generic-method\obj\Debug\net10.0\generic-method.AssemblyInfoInputs.cache
+D:\Folder D\kuliah\Semester 4\KPL\generic-method\generic-method\obj\Debug\net10.0\generic-method.AssemblyInfo.cs
+D:\Folder D\kuliah\Semester 4\KPL\generic-method\generic-method\obj\Debug\net10.0\generic-method.csproj.CoreCompileInputs.cache
+D:\Folder D\kuliah\Semester 4\KPL\generic-method\generic-method\obj\Debug\net10.0\generic-method.sourcelink.json
+D:\Folder D\kuliah\Semester 4\KPL\generic-method\generic-method\bin\Debug\net10.0\generic-method.exe
+D:\Folder D\kuliah\Semester 4\KPL\generic-method\generic-method\bin\Debug\net10.0\generic-method.deps.json
+D:\Folder D\kuliah\Semester 4\KPL\generic-method\generic-method\bin\Debug\net10.0\generic-method.runtimeconfig.json
+D:\Folder D\kuliah\Semester 4\KPL\generic-method\generic-method\bin\Debug\net10.0\generic-method.dll
+D:\Folder D\kuliah\Semester 4\KPL\generic-method\generic-method\bin\Debug\net10.0\generic-method.pdb
+D:\Folder D\kuliah\Semester 4\KPL\generic-method\generic-method\obj\Debug\net10.0\generic-method.dll
+D:\Folder D\kuliah\Semester 4\KPL\generic-method\generic-method\obj\Debug\net10.0\refint\generic-method.dll
+D:\Folder D\kuliah\Semester 4\KPL\generic-method\generic-method\obj\Debug\net10.0\generic-method.pdb
+D:\Folder D\kuliah\Semester 4\KPL\generic-method\generic-method\obj\Debug\net10.0\generic-method.genruntimeconfig.cache
+D:\Folder D\kuliah\Semester 4\KPL\generic-method\generic-method\obj\Debug\net10.0\ref\generic-method.dll
