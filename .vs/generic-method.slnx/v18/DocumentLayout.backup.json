@@ -7,6 +7,10 @@
       "RelativeMoniker": "D:0:0:{0072BDA8-818E-F0CD-6057-FBB20A91620C}|generic-method\\generic-method.csproj|solutionrelative:generic-method\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{0072BDA8-818E-F0CD-6057-FBB20A91620C}|generic-method\\generic-method.csproj|d:\\folder d\\kuliah\\semester 4\\kpl\\generic-method\\generic-method\\datageneric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0072BDA8-818E-F0CD-6057-FBB20A91620C}|generic-method\\generic-method.csproj|solutionrelative:generic-method\\datageneric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{0072BDA8-818E-F0CD-6057-FBB20A91620C}|generic-method\\generic-method.csproj|d:\\folder d\\kuliah\\semester 4\\kpl\\generic-method\\generic-method\\hallogeneric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0072BDA8-818E-F0CD-6057-FBB20A91620C}|generic-method\\generic-method.csproj|solutionrelative:generic-method\\hallogeneric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
@@ -18,11 +22,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "DataGeneric.cs",
+              "DocumentMoniker": "D:\\Folder D\\kuliah\\Semester 4\\KPL\\generic-method\\generic-method\\DataGeneric.cs",
+              "RelativeDocumentMoniker": "generic-method\\DataGeneric.cs",
+              "ToolTip": "D:\\Folder D\\kuliah\\Semester 4\\KPL\\generic-method\\generic-method\\DataGeneric.cs",
+              "RelativeToolTip": "generic-method\\DataGeneric.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T16:11:47.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "HalloGeneric.cs",
               "DocumentMoniker": "D:\\Folder D\\kuliah\\Semester 4\\KPL\\generic-method\\generic-method\\HalloGeneric.cs",
               "RelativeDocumentMoniker": "generic-method\\HalloGeneric.cs",
@@ -41,7 +58,7 @@
               "RelativeDocumentMoniker": "generic-method\\Program.cs",
               "ToolTip": "D:\\Folder D\\kuliah\\Semester 4\\KPL\\generic-method\\generic-method\\Program.cs",
               "RelativeToolTip": "generic-method\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAxAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-28T15:55:41.406Z",
               "EditorCaption": ""
